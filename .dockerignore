@@ -1,0 +1,33 @@
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Next.js
+.next
+out
+
+# Git
+.git
+.gitignore
+
+# Env
+.env*
+!.env.example
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docs
+docs
+README.md
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
